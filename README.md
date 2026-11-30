@@ -7,8 +7,7 @@
 ## Demo Video
 
 * **Project Demonstration Video:** [Watch TrashRobo Demo on Google Drive](https://drive.google.com/drive/folders/14OdEWWrWBl75Np0K36azUfdgn2-e8diq?usp=drive_link)  
-  *(Note: Double-check whether your shared folder link uses `0` or `O` before final submission.)*
-
+ 
 ---
 
 ## Key Features
@@ -27,11 +26,15 @@
 
 ## Repository Contents
 
-* `CSE438_TrashRobo_Final_Report.pdf` — Complete Capstone/Project Final Report (Introduction, Literature Review, Hardware Design, Algorithm & Code, Evaluation, Conclusion, Appendices, and CEP Mapping).
-* `TrashRobo Final code.ino` — Complete Arduino/ESP8266 firmware source code.
-* `Circuit_Connections.docx` — Step-by-step hardware wiring guide and safety checks.
-* `Components_List.docx` — Itemized Bill of Materials (BOM) and cost breakdown.
-* `README.md` — Project overview, pinout reference, and setup instructions.
+| File | Description |
+| :--- | :--- |
+| [`CSE438_TrashRobo_Final_Report_23101089_23101091_23101094.pdf`](./CSE438_TrashRobo_Final_Report_23101089_23101091_23101094.pdf) | Complete CSE 438 final project report (chapters, surveys, CEP mapping, and references) |
+| [`TrashRobo Final code.ino`](./TrashRobo%20Final%20code.ino) | NodeMCU ESP8266 Arduino C++ firmware (autonomous logic + Wi-Fi web server) |
+| [`circuit_diagram.png`](./circuit_diagram.png) | Full hardware circuit and wiring schematic (Cirkit Designer) |
+| [`TrashRobo Survey 1 (Responses).xlsx`](./TrashRobo%20Survey%201%20(Responses).xlsx) | Anonymized stakeholder survey responses from departmental administrative officers ($n=9$) |
+| [`TrashRobo Survey 2 (Responses).xlsx`](./TrashRobo%20Survey%202%20(Responses).xlsx) | Anonymized post-demonstration user feedback responses ($n=20$) |
+| [`Components_List.docx`](./Components_List.docx) | Complete hardware Bill of Materials (BOM) and cost breakdown |
+| [`Circuit_Connections.docx`](./Circuit_Connections.docx) | Step-by-step wiring, safety checks, and pinout guide |
 
 ---
 
