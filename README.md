@@ -31,6 +31,9 @@
 | [`CSE438_TrashRobo_Final_Report_23101089_23101091_23101094.pdf`](./CSE438_TrashRobo_Final_Report_23101089_23101091_23101094.pdf) | Complete CSE 438 final project report (chapters, surveys, CEP mapping, and references) |
 | [`TrashRobo Final code.ino`](./TrashRobo%20Final%20code.ino) | NodeMCU ESP8266 Arduino C++ firmware (autonomous logic + Wi-Fi web server) |
 | [`circuit_diagram.png`](./circuit_diagram.png) | Full hardware circuit and wiring schematic (Cirkit Designer) |
+| [`TrashRobo Hardware Contribution (Ashikur Rahman Anik).pptx`](./TrashRobo%20Hardware%20Contribution%20(Ashikur%20Rahman%20Anik).pptx) | Presentation slides covering hardware, circuit design, chassis, and Wi-Fi setup (ID: 23101091) |
+| [`TrashRobo Software Contribution (Tanjida Sultana Maria).pptx`](./TrashRobo%20Software%20Contribution%20(Tanjida%20Sultana%20Maria).pptx) | Presentation slides covering autonomous algorithm, litter detection, and alerts (ID: 23101094) |
+| [`TrashRobo Survey Contribution (Sheikh Mainul Islam).pptx`](./TrashRobo%20Survey%20Contribution%20(Sheikh%20Mainul%20Islam).pptx) | Presentation slides covering Survey 1, Survey 2, user needs, and literature review (ID: 23101089) |
 | [`TrashRobo Survey 1 (Responses).xlsx`](./TrashRobo%20Survey%201%20(Responses).xlsx) | Anonymized stakeholder survey responses from departmental administrative officers ($n=9$) |
 | [`TrashRobo Survey 2 (Responses).xlsx`](./TrashRobo%20Survey%202%20(Responses).xlsx) | Anonymized post-demonstration user feedback responses ($n=20$) |
 | [`Components_List.docx`](./Components_List.docx) | Complete hardware Bill of Materials (BOM) and cost breakdown |
